@@ -11,6 +11,7 @@ ol li {
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 #table {
+    background: #90EE90;
     text-align:center;
     line-height:200%
 }
