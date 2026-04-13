@@ -1,8 +1,10 @@
 .header {
+    background: #77DD77;
     justify-content: center;
     text-align:center;
 }
 ol li {
+    background: #B2FBA5;
     list-style-position: inside;
 }
 .exam {
@@ -14,15 +16,15 @@ ol li {
 footer {
     padding-top: 3px;
     padding-bottom: 3px;
-    padding-left:  30px;
-    background: #444;
-    color: white;
+    padding-left: 30px;
+    background: #7bb074;
+    color: black;
 }
 a.foo:hover {
   text-decoration-color: black;
   color: black;
 }
 a.foo {
-  text-decoration-color: white;
-  color: white;
+    text-decoration-color: white;
+    color: white;
 }
