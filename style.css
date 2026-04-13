@@ -1,10 +1,10 @@
 .header {
-    background: white;
+    background: #77DD77;
     justify-content: center;
     text-align:center;
 }
 ol li {
-    background: white;
+    background: #B2FBA5;
     list-style-position: inside;
 }
 .exam {
